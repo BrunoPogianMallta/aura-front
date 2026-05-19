@@ -1,0 +1,233 @@
+.shop-screen {
+  min-height: 100vh;
+  padding: 24px;
+  color: white;
+  background:
+    radial-gradient(circle at top left, rgba(250, 204, 21, 0.22), transparent 32%),
+    radial-gradient(circle at top right, rgba(168, 85, 247, 0.22), transparent 30%),
+    linear-gradient(135deg, #050816, #0f172a 55%, #020617);
+}
+
+.shop-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.94);
+  border: 4px solid #334155;
+  border-radius: 26px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 8px 0 #020617;
+}
+
+.shop-badge {
+  display: inline-block;
+  background: #facc15;
+  color: #422006;
+  border: 3px solid #020617;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.shop-header h1 {
+  font-size: clamp(2.2rem, 5vw, 4.2rem);
+  color: #facc15;
+  text-shadow: 4px 4px 0 #713f12;
+}
+
+.shop-header p {
+  color: #cbd5e1;
+}
+
+.shop-header button {
+  background: #38bdf8;
+  color: #082f49;
+  border: 3px solid #020617;
+  border-radius: 14px;
+  padding: 12px 18px;
+  font-weight: 900;
+  box-shadow: 0 6px 0 #020617;
+}
+
+.shop-player-panel {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  background: rgba(15, 23, 42, 0.94);
+  border: 4px solid #334155;
+  border-radius: 22px;
+  padding: 20px;
+  margin-bottom: 22px;
+  box-shadow: 0 6px 0 #020617;
+}
+
+.shop-player-panel label {
+  display: block;
+  color: #93c5fd;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.shop-player-panel select {
+  padding: 14px;
+  min-width: 280px;
+  border-radius: 14px;
+  border: 3px solid #020617;
+  background: #0f172a;
+  color: white;
+  font-weight: 900;
+}
+
+.wallet-card {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.wallet-card strong {
+  color: #facc15;
+}
+
+.wallet-card span {
+  background: #0f172a;
+  border: 2px solid #334155;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-weight: 900;
+}
+
+.shop-message {
+  background: #0f172a;
+  border: 3px solid #22c55e;
+  border-radius: 18px;
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  color: #86efac;
+  font-weight: 900;
+  box-shadow: 0 5px 0 #020617;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.shop-item-card {
+  background: #1e293b;
+  border: 4px solid #334155;
+  border-radius: 24px;
+  padding: 22px;
+  box-shadow: 0 10px 0 #020617;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item-image {
+  height: 120px;
+  border-radius: 20px;
+  background: #0f172a;
+  border: 3px solid #020617;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.item-type {
+  color: #93c5fd;
+  font-weight: 900;
+  font-size: 0.85rem;
+}
+
+.item-info h2 {
+  color: white;
+  margin: 6px 0;
+}
+
+.item-info p {
+  color: #cbd5e1;
+  line-height: 1.4;
+}
+
+.item-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.item-footer strong {
+  color: #facc15;
+}
+
+.item-footer button {
+  border: 3px solid #020617;
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-weight: 900;
+  background: #22c55e;
+  color: #052e16;
+  box-shadow: 0 5px 0 #020617;
+}
+
+.equip-btn {
+  background: #38bdf8 !important;
+  color: #082f49 !important;
+}
+
+.equipped-btn {
+  background: #a855f7 !important;
+  color: white !important;
+  opacity: 0.8;
+}
+
+.rarity-common {
+  border-color: #64748b;
+}
+
+.rarity-rare {
+  border-color: #38bdf8;
+  box-shadow: 0 10px 0 #020617, 0 0 22px rgba(56, 189, 248, 0.25);
+}
+
+.rarity-epic {
+  border-color: #a855f7;
+  box-shadow: 0 10px 0 #020617, 0 0 24px rgba(168, 85, 247, 0.35);
+}
+
+.rarity-legendary {
+  border-color: #f97316;
+  box-shadow: 0 10px 0 #020617, 0 0 28px rgba(249, 115, 22, 0.45);
+}
+
+@media (max-width: 760px) {
+  .shop-screen {
+    padding: 14px;
+  }
+
+  .shop-header,
+  .shop-player-panel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .shop-header button,
+  .shop-player-panel select {
+    width: 100%;
+  }
+
+  .item-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .item-footer button {
+    width: 100%;
+  }
+}

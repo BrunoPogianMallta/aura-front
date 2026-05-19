@@ -1,0 +1,86 @@
+.avatar-root {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto;
+}
+
+.avatar-layer {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  pointer-events: none;
+}
+
+.frame-layer {
+  z-index: 1;
+}
+
+.aura-layer {
+  z-index: 2;
+
+  animation: auraPulse 2.5s infinite ease-in-out;
+
+  filter:
+    drop-shadow(0 0 10px #00e5ff)
+    drop-shadow(0 0 30px #00e5ff);
+}
+
+.weapon-layer {
+  z-index: 6;
+}
+
+.avatar-pet {
+  position: absolute;
+
+  width: 42%;
+  height: 42%;
+
+  object-fit: contain;
+
+  right: -12%;
+  bottom: -2%;
+
+  z-index: 20;
+
+  animation: petFloat 3s infinite ease-in-out;
+}
+
+@keyframes auraPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+}
+
+@keyframes petFloat {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
